@@ -1,0 +1,86 @@
+﻿@{
+    ViewData["Title"] = "Welcome - Claiming System";
+    Layout = null;
+    <!-- since you said you don’t want to link Layout -->
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"]</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #005baa, #00c6fb);
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #003d73;
+            padding: 20px;
+            text-align: center;
+        }
+
+            header h1 {
+                margin: 0;
+            }
+
+        .container {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .login-options {
+            margin-top: 40px;
+        }
+
+            .login-options a {
+                display: inline-block;
+                margin: 15px;
+                padding: 15px 30px;
+                border-radius: 8px;
+                background: #fff;
+                color: #003d73;
+                font-weight: bold;
+                text-decoration: none;
+                transition: 0.3s;
+            }
+
+                .login-options a:hover {
+                    background: #00c6fb;
+                    color: #fff;
+                }
+
+        footer {
+            margin-top: 80px;
+            padding: 15px;
+            text-align: center;
+            background: #003d73;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the Claiming System Prototype</h1>
+        <p>A simple prototype</p>
+    </header>
+
+    <div class="container">
+        <h2>Select your login role</h2>
+        <div class="login-options">
+            <a href="/Account/Login?role=Lecturer">Lecturer Login</a>
+            <a href="/Account/Login?role=Coordinator">Coordinator Login</a>
+            <a href="/Account/Login?role=Manager">Manager Login</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; @DateTime.Now.Year - Claiming System Prototype</p>
+    </footer>
+</body>
+</html>

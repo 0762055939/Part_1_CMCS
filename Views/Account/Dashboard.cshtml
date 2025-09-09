@@ -1,0 +1,56 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+    var role = ViewBag.Role ?? "Lecturer";
+}
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0">
+        <div class="card-header bg-primary text-white text-center">
+            <h2>@role Dashboard</h2>
+        </div>
+        <div class="card-body">
+            @if (TempData["Message"] != null)
+            {
+                <div class="alert alert-success text-center">
+                    @TempData["Message"]
+                </div>
+            }
+
+            <p class="lead text-center">
+                Welcome <strong>user</strong>! You are logged in as <b>@role</b>.
+            </p>
+
+            <div class="row mt-4 text-center">
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Submit Claim</h5>
+                            <p class="card-text">Create and submit a new monthly claim.</p>
+                            <a href="/Home/SubmitClaim" class="btn btn-outline-primary">Go</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">View Claim Status</h5>
+                            <p class="card-text">Track the progress of your claims.</p>
+                            <a href="/Home/ClaimStatus" class="btn btn-outline-success">Go</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">Approvals</h5>
+                            <p class="card-text">Approve or reject claims (for coordinators/managers).</p>
+                            <a href="/Home/Approvals" class="btn btn-outline-danger">Go</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

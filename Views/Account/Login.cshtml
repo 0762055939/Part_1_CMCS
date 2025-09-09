@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<h2>@ViewBag.Role Login</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div style="color:red;">@ViewBag.Error</div>
+}
+
+<form method="post">
+    <label>Username:</label>
+    <input type="text" name="username" required /><br /><br />
+
+    <label>Password:</label>
+    <input type="password" name="password" required /><br /><br />
+
+    <input type="hidden" name="role" value="@ViewBag.Role" />
+
+    <button type="submit">Login</button>
+</form>
